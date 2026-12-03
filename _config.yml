@@ -1,0 +1,15 @@
+title: Chibuzor Nwalor
+author: Chibuzor Nwalor
+description: >-
+  Notes on building AI systems: agents, evals, training small models and inference.
+url: "https://chibuzor-in.github.io"
+baseurl: ""
+github_username: Chibuzor-IN
+theme: minima
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+permalink: /:title/
+exclude:
+  - README.md

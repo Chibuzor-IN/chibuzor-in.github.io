@@ -1,0 +1,28 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 460' role='img' aria-label='Claude Opus 5.5 launch evals: top score on 3 of 5 benchmarks' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12'>
+<rect width='760' height='460' fill='#ffffff'/>
+<text x='20' y='28' font-size='16' fill='#111'>Claude Opus 5.5 launch evals: top score on 3 of 5 benchmarks</text>
+<text x='20' y='50' fill='#555'>Score (%), higher is better</text>
+<rect x='20' y='64' width='12' height='12' fill='#2563eb' fill-opacity='1'/><text x='38' y='75' fill='#111'>Claude Opus 5.5</text>
+<rect x='190' y='64' width='12' height='12' fill='#8a8a8a' fill-opacity='0.85'/><text x='208' y='75' fill='#111'>Claude Opus 5</text>
+<rect x='360' y='64' width='12' height='12' fill='#8a8a8a' fill-opacity='0.45'/><text x='378' y='75' fill='#111'>GPT-6 Astra</text>
+<text x='20' y='126' fill='#111'>Terminal-Bench 4.0</text>
+<rect x='230' y='100' width='292.2' height='14' fill='#2563eb' fill-opacity='1'><title>Terminal-Bench 4.0, Claude Opus 5.5: 66.4%</title></rect><text x='528.2' y='111' fill='#555'>66.4%</text>
+<rect x='230' y='117' width='230.1' height='14' fill='#8a8a8a' fill-opacity='0.85'><title>Terminal-Bench 4.0, Claude Opus 5: 52.3%</title></rect><text x='466.1' y='128' fill='#555'>52.3%</text>
+<rect x='230' y='134' width='254.8' height='14' fill='#8a8a8a' fill-opacity='0.45'><title>Terminal-Bench 4.0, GPT-6 Astra: 57.9%</title></rect><text x='490.8' y='145' fill='#555'>57.9%</text>
+<text x='20' y='196' fill='#111'>FrontierCode v1.1</text>
+<rect x='230' y='170' width='239.4' height='14' fill='#2563eb' fill-opacity='1'><title>FrontierCode v1.1, Claude Opus 5.5: 54.4%</title></rect><text x='475.4' y='181' fill='#555'>54.4%</text>
+<rect x='230' y='187' width='211.2' height='14' fill='#8a8a8a' fill-opacity='0.85'><title>FrontierCode v1.1, Claude Opus 5: 48.0%</title></rect><text x='447.2' y='198' fill='#555'>48.0%</text>
+<rect x='230' y='204' width='234.5' height='14' fill='#8a8a8a' fill-opacity='0.45'><title>FrontierCode v1.1, GPT-6 Astra: 53.3%</title></rect><text x='470.5' y='215' fill='#555'>53.3%</text>
+<text x='20' y='266' fill='#111'>AutomationBench</text>
+<rect x='230' y='240' width='176.0' height='14' fill='#2563eb' fill-opacity='1'><title>AutomationBench, Claude Opus 5.5: 40.0%</title></rect><text x='412.0' y='251' fill='#555'>40.0%</text>
+<rect x='230' y='257' width='118.4' height='14' fill='#8a8a8a' fill-opacity='0.85'><title>AutomationBench, Claude Opus 5: 26.9%</title></rect><text x='354.4' y='268' fill='#555'>26.9%</text>
+<rect x='230' y='274' width='182.2' height='14' fill='#8a8a8a' fill-opacity='0.45'><title>AutomationBench, GPT-6 Astra: 41.4%</title></rect><text x='418.2' y='285' fill='#555'>41.4%</text>
+<text x='20' y='336' fill='#111'>HLE (with tools)</text>
+<rect x='230' y='310' width='297.9' height='14' fill='#2563eb' fill-opacity='1'><title>HLE (with tools), Claude Opus 5.5: 67.7%</title></rect><text x='533.9' y='321' fill='#555'>67.7%</text>
+<rect x='230' y='327' width='279.8' height='14' fill='#8a8a8a' fill-opacity='0.85'><title>HLE (with tools), Claude Opus 5: 63.6%</title></rect><text x='515.8' y='338' fill='#555'>63.6%</text>
+<rect x='230' y='344' width='251.7' height='14' fill='#8a8a8a' fill-opacity='0.45'><title>HLE (with tools), GPT-6 Astra: 57.2%</title></rect><text x='487.7' y='355' fill='#555'>57.2%</text>
+<text x='20' y='406' fill='#111'>Terminal-Bench-Science 0.1</text>
+<rect x='230' y='380' width='258.3' height='14' fill='#2563eb' fill-opacity='1'><title>Terminal-Bench-Science 0.1, Claude Opus 5.5: 58.7%</title></rect><text x='494.3' y='391' fill='#555'>58.7%</text>
+<rect x='230' y='397' width='127.6' height='14' fill='#8a8a8a' fill-opacity='0.85'><title>Terminal-Bench-Science 0.1, Claude Opus 5: 29.0%</title></rect><text x='363.6' y='408' fill='#555'>29.0%</text>
+<rect x='230' y='414' width='284.2' height='14' fill='#8a8a8a' fill-opacity='0.45'><title>Terminal-Bench-Science 0.1, GPT-6 Astra: 64.6%</title></rect><text x='520.2' y='425' fill='#555'>64.6%</text>
+</svg>
