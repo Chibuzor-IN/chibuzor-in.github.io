@@ -13,3 +13,6 @@ kramdown:
 permalink: /:title/
 exclude:
   - README.md
+# Minima only loads _includes/google-analytics.html when this is set;
+# that file now holds the Cloudflare Web Analytics script instead.
+google_analytics: cloudflare
